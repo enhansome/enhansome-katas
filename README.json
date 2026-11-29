@@ -911,7 +911,7 @@
             "open_issues": 0,
             "owner": "emilybache",
             "repo": "GildedRose-Refactoring-Kata",
-            "stars": 4325,
+            "stars": 4326,
             "topics": []
           },
           "first_seen": "2026-08-29T01:57:42.951Z"
@@ -958,7 +958,7 @@
             "open_issues": 8,
             "owner": "XD-DENG",
             "repo": "SQL-exercise",
-            "stars": 1542,
+            "stars": 1543,
             "topics": [
               "sql"
             ]
@@ -1083,7 +1083,7 @@
             "language": "LabVIEW",
             "license": "MIT",
             "last_commit": "2026-08-05T06:56:06Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "emilybache",
             "repo": "Parrot-Refactoring-Kata",
             "stars": 136,
@@ -1539,7 +1539,7 @@
             "open_issues": 1,
             "owner": "gamontal",
             "repo": "awesome-katas",
-            "stars": 3181,
+            "stars": 3182,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1564,7 +1564,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T01:44:58.480Z",
+    "last_updated": "2026-11-29T00:10:50.335Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of code katas",
@@ -1576,7 +1576,7 @@
       "open_issues": 1,
       "owner": "gamontal",
       "repo": "awesome-katas",
-      "stars": 3181,
+      "stars": 3182,
       "topics": [
         "awesome",
         "awesome-list",
