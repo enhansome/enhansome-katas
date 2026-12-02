@@ -84,10 +84,10 @@ A kata, or code kata, is defined as an exercise in programming which helps hone 
 * [The Quantum Katas](https://github.com/Microsoft/QuantumKatas) ⚠️ Archived
 * [Gilded Rose - Many languages](https://github.com/emilybache/GildedRose-Refactoring-Kata) ⭐ 4,328 | 🐛 0 | 🌐 XSLT | 📅 2026-08-21
 * [Git katas](https://github.com/praqma-training/gitkatas) ⭐ 1,698 | 🐛 66 | 🌐 Shell | 📅 2026-10-26
-* [SQL-exercise](https://github.com/XD-DENG/SQL-exercise) ⭐ 1,543 | 🐛 8 | 📅 2023-11-11
+* [SQL-exercise](https://github.com/XD-DENG/SQL-exercise) ⭐ 1,544 | 🐛 8 | 📅 2023-11-11
 * [Tennis Refactoring Kata](https://github.com/emilybache/Tennis-Refactoring-Kata) ⭐ 833 | 🐛 1 | 🌐 TypeScript | 📅 2026-08-31
 * [RPG Game kata](https://github.com/ardalis/kata-catalog/blob/master/katas/RPG%20Combat.md) ⭐ 773 | 🐛 12 | 🌐 C# | 📅 2024-02-14
-* [Gilded Rose Original - C#](https://github.com/NotMyself/GildedRose) ⭐ 418 | 🐛 7 | 🌐 C# | 📅 2024-07-03
+* [Gilded Rose Original - C#](https://github.com/NotMyself/GildedRose) ⭐ 419 | 🐛 7 | 🌐 C# | 📅 2024-07-03
 * [Racing Car Katas](https://github.com/emilybache/Racing-Car-Katas) ⭐ 322 | 🐛 1 | 🌐 Java | 📅 2025-05-22
 * [Docker Katas](https://github.com/eficode-academy/docker-katas) ⭐ 293 | 🐛 14 | 🌐 Dockerfile | 📅 2026-09-11
 * [Parrot Refactoring Kata](https://github.com/emilybache/Parrot-Refactoring-Kata) ⭐ 136 | 🐛 0 | 🌐 LabVIEW | 📅 2026-11-30
@@ -133,4 +133,4 @@ A kata, or code kata, is defined as an exercise in programming which helps hone 
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._

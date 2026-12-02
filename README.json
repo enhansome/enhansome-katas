@@ -882,7 +882,7 @@
             "open_issues": 22,
             "owner": "microsoft",
             "repo": "QuantumKatas",
-            "stars": 4924,
+            "stars": 4925,
             "topics": [
               "coding-kata",
               "hacktoberfest",
@@ -958,7 +958,7 @@
             "open_issues": 8,
             "owner": "XD-DENG",
             "repo": "SQL-exercise",
-            "stars": 1543,
+            "stars": 1544,
             "topics": [
               "sql"
             ]
@@ -1023,7 +1023,7 @@
             "open_issues": 7,
             "owner": "NotMyself",
             "repo": "GildedRose",
-            "stars": 418,
+            "stars": 419,
             "topics": []
           },
           "first_seen": "2026-08-29T01:57:42.951Z"
@@ -1564,7 +1564,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T08:48:15.538Z",
+    "last_updated": "2026-12-02T15:23:22.653Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of code katas",
